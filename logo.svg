@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" /> <!-- Very Deep Emerald -->
+      <stop offset="100%" stop-color="#020617" /> <!-- Slate Dark -->
+    </linearGradient>
+    <!-- Taka Coin Gradient -->
+    <linearGradient id="coinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" /> <!-- Light Emerald -->
+      <stop offset="100%" stop-color="#059669" /> <!-- Dark Emerald -->
+    </linearGradient>
+    <!-- Card Accent Gradient -->
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+  <!-- Background Rounded Circle -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  
+  <!-- Outer glowing ring -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="url(#glowGrad)" stroke-width="12" stroke-opacity="0.25" stroke-dasharray="16 12" />
+
+  <!-- Inner Money Wallet Shape & Coin -->
+  <!-- Wallet Body -->
+  <path d="M140 220 C140 180, 180 180, 320 180 C360 180, 372 196, 372 230 L372 340 C372 374, 340 380, 300 380 L180 380 C140 380, 140 374, 140 340 Z" fill="#065f46" opacity="0.8" />
+  
+  <!-- Wallet Flap -->
+  <path d="M372 220 L280 220 C260 220, 250 230, 250 250 C250 270, 260 280, 280 280 L372 280 Z" fill="#047857" />
+  
+  <!-- Flap Metal Button -->
+  <circle cx="280" cy="250" r="14" fill="#10b981" />
+  <circle cx="280" cy="250" r="6" fill="#ecfdf5" />
+
+  <!-- The Taka Coin -->
+  <circle cx="256" cy="210" r="70" fill="url(#coinGrad)" stroke="#10b981" stroke-width="6" />
+  
+  <!-- Inside Coin Rim -->
+  <circle cx="256" cy="210" r="56" fill="none" stroke="#ecfdf5" stroke-width="2" stroke-dasharray="8 6" opacity="0.6" />
+  
+  <!-- Bengali Taka Symbol "৳" on Coin -->
+  <text x="256" y="240" font-family="'Inter', system-ui, sans-serif" font-weight="900" font-size="94" fill="#ecfdf5" text-anchor="middle">৳</text>
+</svg>
