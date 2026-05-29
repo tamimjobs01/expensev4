@@ -1,6 +1,6 @@
 {
-  "name": "TakaTracker",
-  "description": "A full-featured Expense Tracker PWA with Bangla-English support, Dark Mode, custom calculator, and budget tracking.",
+  "name": "TakaTracker Modern",
+  "description": "Premium multi-theme expense manager featuring a customized date planner, calculation ledger logs, custom category builders, and elegant outlines.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
